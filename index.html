@@ -4,6 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Тірський Данило Станіславович, ІО-45, ЛР №8, варіант 4</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
@@ -11,8 +14,8 @@
     <div class="container header-inner">
       <a href="#top" class="logo">Design</a>
       <nav class="nav-menu" aria-label="Головна навігація">
-        <a href="#features">Home</a>
-        <a href="#workflow">Dropdown</a>
+        <a href="#features" class="active">Home</a>
+        <a href="#workflow">Dropdown <span aria-hidden="true">⌄</span></a>
         <a href="#services">Inner Page</a>
         <a href="#blog">Contact us</a>
       </nav>
@@ -33,14 +36,14 @@
 
           <div class="mini-features">
             <div class="mini-feature">
-              <span class="badge-icon" aria-hidden="true">✦</span>
+              <svg class="line-icon" viewBox="0 0 40 40" aria-hidden="true"><circle cx="16" cy="14" r="10" class="fill"/><rect x="10" y="18" width="22" height="16" rx="2"/><path d="M14 24h14M14 29h9"/></svg>
               <div>
                 <h2>High Quality</h2>
                 <p>Акуратна типографіка, продумана сітка та стабільне відображення у браузерах.</p>
               </div>
             </div>
             <div class="mini-feature">
-              <span class="badge-icon" aria-hidden="true">❖</span>
+              <svg class="line-icon" viewBox="0 0 40 40" aria-hidden="true"><circle cx="18" cy="12" r="9" class="fill"/><rect x="8" y="16" width="26" height="18" rx="2"/><path d="M13 22h8v7h-8zM25 22h5M25 27h5"/></svg>
               <div>
                 <h2>High Quality</h2>
                 <p>Гнучка структура компонентів, яку легко масштабувати під нові завдання.</p>
@@ -69,18 +72,22 @@
         <div class="stat-item">
           <div class="stat-value">99.55%</div>
           <div class="stat-label">Позитивних оцінок якості</div>
+          <p class="stat-desc">Середня оцінка робіт від користувачів.</p>
         </div>
         <div class="stat-item">
           <div class="stat-value">98,000+</div>
           <div class="stat-label">Активних користувачів</div>
+          <p class="stat-desc">Люди, які щодня працюють з шаблонами.</p>
         </div>
         <div class="stat-item">
           <div class="stat-value">99.99%</div>
           <div class="stat-label">Стабільність роботи сервісів</div>
+          <p class="stat-desc">Час безперебійної роботи серверів.</p>
         </div>
         <div class="stat-item">
           <div class="stat-value">1M+</div>
           <div class="stat-label">Завантажень і реалізацій</div>
+          <p class="stat-desc">Проєкти, створені на основі шаблонів.</p>
         </div>
       </div>
     </section>
@@ -95,23 +102,23 @@
 
         <div class="steps-grid">
           <article class="step-card">
-            <div class="step-icon">1</div>
+            <svg class="line-icon" viewBox="0 0 40 40" aria-hidden="true"><circle cx="15" cy="13" r="10" class="fill"/><circle cx="22" cy="16" r="7"/><path d="M22 23v6M14 34h16M18 29h8"/></svg>
             <h3>1. Create an account</h3>
             <p>Створіть робочий простір, визначте структуру сторінки та підготуйте базові стилі.</p>
           </article>
 
-          <div class="step-arrow" aria-hidden="true">→</div>
+          <div class="step-arrow" aria-hidden="true"><svg viewBox="0 0 60 24"><path d="M2 18 C 18 4, 38 4, 54 12" /><path d="M48 6 L 55 12 L 47 16" /></svg></div>
 
           <article class="step-card">
-            <div class="step-icon">2</div>
+            <svg class="line-icon" viewBox="0 0 40 40" aria-hidden="true"><circle cx="17" cy="13" r="10" class="fill"/><path d="M20 8a7 7 0 0 1 4 13v4h-8v-4a7 7 0 0 1 4-13zM17 29h6M18 33h4"/></svg>
             <h3>2. Create new orders</h3>
             <p>Наповніть секції контентом, налаштуйте сітку та перевірте адаптивність на різних екранах.</p>
           </article>
 
-          <div class="step-arrow" aria-hidden="true">→</div>
+          <div class="step-arrow" aria-hidden="true"><svg viewBox="0 0 60 24"><path d="M2 18 C 18 4, 38 4, 54 12" /><path d="M48 6 L 55 12 L 47 16" /></svg></div>
 
           <article class="step-card">
-            <div class="step-icon">3</div>
+            <svg class="line-icon" viewBox="0 0 40 40" aria-hidden="true"><circle cx="17" cy="12" r="10" class="fill"/><path d="M8 30h24M12 30v-8h16v8M14 34a2 2 0 1 0 0.1 0M26 34a2 2 0 1 0 0.1 0M20 8v14"/></svg>
             <h3>3. Ship and track</h3>
             <p>Опублікуйте проєкт на хостингу та контролюйте його коректну роботу після оновлень.</p>
           </article>
@@ -147,7 +154,7 @@
     </section>
 
     <!-- Цитата та останні публікації блогу -->
-    <section id="blog" class="blog-section">
+    <section id="blog" class="testimonial-section">
       <div class="container">
         <div class="testimonial-box">
           <img
@@ -160,8 +167,16 @@
           </p>
           <div class="testimonial-author">Олена Коваленко</div>
           <div class="testimonial-role">Frontend Team Lead</div>
+          <span class="slider-arrow prev" aria-hidden="true">←</span>
+          <span class="slider-arrow next" aria-hidden="true">→</span>
+          <div class="slider-dots" aria-hidden="true"><span class="on"></span><span></span><span></span></div>
         </div>
 
+      </div>
+    </section>
+
+    <section class="posts-section">
+      <div class="container">
         <div class="section-heading center blog-heading">
           <span class="eyebrow">Blog</span>
           <h2>Latest Blog Posts</h2>
